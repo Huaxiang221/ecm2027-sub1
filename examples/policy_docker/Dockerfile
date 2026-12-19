@@ -10,9 +10,8 @@ COPY robofinals/__init__.py /app/robofinals/__init__.py
 COPY robofinals/distributed/chamber_schema.py /app/robofinals/distributed/chamber_schema.py
 COPY robofinals/distributed/grpc_policy.py /app/robofinals/distributed/grpc_policy.py
 COPY robofinals/distributed/policy_v1_pb2.py /app/robofinals/distributed/policy_v1_pb2.py
+COPY examples/policy_docker/checkpoints/base_trajectory.npz /app/checkpoints/base_trajectory.npz
+COPY examples/policy_docker/checkpoints/helper_models.npz /app/checkpoints/helper_models.npz
 COPY examples/policy_docker/example_policy.py /app/example_policy.py
-
-# When upgrading to a learned model (e.g. ACT), copy weights into /app/checkpoints
-# and allow them in examples/policy_docker/Dockerfile.dockerignore.
 
 ENTRYPOINT ["python", "-u", "/app/example_policy.py"]

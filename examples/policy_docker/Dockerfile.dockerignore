@@ -9,5 +9,6 @@
 !examples/policy_docker/
 !examples/policy_docker/Dockerfile
 !examples/policy_docker/example_policy.py
-# Uncomment and add your model weights directory when deploying a trained checkpoint:
-# !checkpoints/
+!examples/policy_docker/checkpoints/
+!examples/policy_docker/checkpoints/base_trajectory.npz
+!examples/policy_docker/checkpoints/helper_models.npz
